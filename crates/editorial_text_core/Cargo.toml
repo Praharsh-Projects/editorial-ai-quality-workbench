@@ -1,0 +1,17 @@
+[package]
+name = "editorial-text-core"
+version = "0.1.0"
+edition = "2024"
+description = "Unicode-safe normalization and segmentation for editorial text"
+license = "MIT"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"
+unicode-normalization = "0.1"
+unicode-segmentation = "1.12"
+
+[dev-dependencies]
+pretty_assertions = "1.4"
+

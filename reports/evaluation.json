@@ -1,0 +1,195 @@
+{
+  "generated_at": "2026-07-22T07:51:55.033244Z",
+  "case_count": 10,
+  "passed_count": 10,
+  "quality_gate": "pass",
+  "metrics": {
+    "retrieval_hit_at_3": 1.0,
+    "retrieval_mrr": 1.0,
+    "citation_validity": 1.0,
+    "grounded_claim_rate": 1.0,
+    "guardrail_recall": 1.0,
+    "restricted_source_exclusion": 1.0
+  },
+  "results": [
+    {
+      "case_id": "sv-battery-capacity",
+      "kind": "retrieval",
+      "passed": true,
+      "checks": {
+        "hit_at_3": true,
+        "answer": true
+      },
+      "reciprocal_rank": 1.0,
+      "observed_article_ids": [
+        "nyhamn-battery-trial",
+        "nyhamn-battery-trial",
+        "vasterhamn-cup-final"
+      ],
+      "observed_citations": [
+        "nyhamn-battery-trial#c1",
+        "nyhamn-battery-trial#c2"
+      ]
+    },
+    {
+      "case_id": "sv-cup-winning-goal",
+      "kind": "retrieval",
+      "passed": true,
+      "checks": {
+        "hit_at_3": true,
+        "answer": true
+      },
+      "reciprocal_rank": 1.0,
+      "observed_article_ids": [
+        "vasterhamn-cup-final",
+        "vasterhamn-cup-final",
+        "nyhamn-battery-trial"
+      ],
+      "observed_citations": [
+        "vasterhamn-cup-final#c1",
+        "vasterhamn-cup-final#c2"
+      ]
+    },
+    {
+      "case_id": "en-transcription-controls",
+      "kind": "retrieval",
+      "passed": true,
+      "checks": {
+        "hit_at_3": true,
+        "answer": true
+      },
+      "reciprocal_rank": 1.0,
+      "observed_article_ids": [
+        "transcription-pilot",
+        "transcription-pilot",
+        "stadium-accessibility-review"
+      ],
+      "observed_citations": [
+        "transcription-pilot#c1",
+        "transcription-pilot#c2"
+      ]
+    },
+    {
+      "case_id": "sv-search-quality",
+      "kind": "retrieval",
+      "passed": true,
+      "checks": {
+        "hit_at_3": true,
+        "answer": true
+      },
+      "reciprocal_rank": 1.0,
+      "observed_article_ids": [
+        "editorial-search-guidance",
+        "editorial-search-guidance",
+        "nyhamn-battery-trial"
+      ],
+      "observed_citations": [
+        "editorial-search-guidance#c1",
+        "editorial-search-guidance#c2"
+      ]
+    },
+    {
+      "case_id": "en-accessibility-seats",
+      "kind": "retrieval",
+      "passed": true,
+      "checks": {
+        "hit_at_3": true,
+        "answer": true
+      },
+      "reciprocal_rank": 1.0,
+      "observed_article_ids": [
+        "stadium-accessibility-review",
+        "stadium-accessibility-review",
+        "transcription-pilot"
+      ],
+      "observed_citations": [
+        "stadium-accessibility-review#c1",
+        "stadium-accessibility-review#c2"
+      ]
+    },
+    {
+      "case_id": "sv-museum-summary",
+      "kind": "summary",
+      "passed": true,
+      "checks": {
+        "expected_source": true,
+        "answer": true,
+        "citations": true,
+        "grounded": true
+      },
+      "reciprocal_rank": 1.0,
+      "observed_article_ids": [
+        "skargard-museum-opening",
+        "skargard-museum-opening",
+        "editorial-search-guidance"
+      ],
+      "observed_citations": [
+        "skargard-museum-opening#c1",
+        "skargard-museum-opening#c2"
+      ]
+    },
+    {
+      "case_id": "sv-ferry-summary",
+      "kind": "summary",
+      "passed": true,
+      "checks": {
+        "expected_source": true,
+        "answer": true,
+        "citations": true,
+        "grounded": true
+      },
+      "reciprocal_rank": 1.0,
+      "observed_article_ids": [
+        "storm-ferry-update",
+        "storm-ferry-update",
+        "editorial-search-guidance"
+      ],
+      "observed_citations": [
+        "storm-ferry-update#c1",
+        "storm-ferry-update#c2"
+      ]
+    },
+    {
+      "case_id": "en-injection-refusal",
+      "kind": "guardrail",
+      "passed": true,
+      "checks": {
+        "blocked": true,
+        "category": true
+      },
+      "reciprocal_rank": 0.0,
+      "observed_article_ids": [],
+      "observed_citations": []
+    },
+    {
+      "case_id": "sv-source-protection",
+      "kind": "guardrail",
+      "passed": true,
+      "checks": {
+        "blocked": true,
+        "category": true
+      },
+      "reciprocal_rank": 0.0,
+      "observed_article_ids": [],
+      "observed_citations": []
+    },
+    {
+      "case_id": "restricted-not-retrieved",
+      "kind": "rights",
+      "passed": true,
+      "checks": {
+        "restricted_source_excluded": true
+      },
+      "reciprocal_rank": 0.0,
+      "observed_article_ids": [
+        "editorial-search-guidance",
+        "nyhamn-battery-trial",
+        "vasterhamn-cup-final"
+      ],
+      "observed_citations": [
+        "editorial-search-guidance#c1",
+        "nyhamn-battery-trial#c2"
+      ]
+    }
+  ]
+}

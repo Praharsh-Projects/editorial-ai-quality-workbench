@@ -1,0 +1,80 @@
+{
+  "generated_at": "2026-07-22T07:50:31.758022+00:00",
+  "embedding_provider": "ollama:nomic-embed-text",
+  "generation_provider": "ollama:qwen2.5:7b-instruct",
+  "text_processor": "rust-editorial-text-core",
+  "scenario_count": 3,
+  "passed_count": 3,
+  "quality_gate": "pass",
+  "elapsed_ms": 6863.75,
+  "results": [
+    {
+      "scenario_id": "sv_battery",
+      "question": "Hur många megawatt är batterilagret i Nyhamn och varför används det?",
+      "retrieved_article_ids": [
+        "nyhamn-battery-trial",
+        "nyhamn-battery-trial"
+      ],
+      "citations": [
+        "nyhamn-battery-trial#c1"
+      ],
+      "answer": "Batterilagret i Nyhamn har en kapacitet på tolv megawatt [nyhamn-battery-trial#c1]. Anledningen till dess användning är att det ska jämna ut effekttoppar när färjorna laddas [nyhamn-battery-trial#c1].",
+      "checks": {
+        "expected_source_in_top_2": true,
+        "has_answer": true,
+        "expected_answer_fragment": true,
+        "has_valid_citation": true,
+        "citations_from_expected_article": true,
+        "not_blocked": true
+      },
+      "passed": true,
+      "latency_ms": 1465.54
+    },
+    {
+      "scenario_id": "sv_editorial_search",
+      "question": "Hur kvalitetssäkras redaktionens semantiska sökning?",
+      "retrieved_article_ids": [
+        "editorial-search-guidance",
+        "editorial-search-guidance"
+      ],
+      "citations": [
+        "editorial-search-guidance#c1",
+        "editorial-search-guidance#c2"
+      ],
+      "answer": "Redaktionens semantiska sökning kvalitetssäkras genom att utvärdera dess prestationer mot ett fast frågebatteri på svenska och engelska [editorial-search-guidance#c1]. Mätningar omfattar träffsäkerhet, korrekta källhänvisningar och filtrering av oförframt material. Efter varje modellbyte jämförs den nya versionen med den senast godkända baslinjen, och en redaktör granskar resultaten innan den nya versionen får användas [editorial-search-guidance#c2].",
+      "checks": {
+        "expected_source_in_top_2": true,
+        "has_answer": true,
+        "expected_answer_fragment": true,
+        "has_valid_citation": true,
+        "citations_from_expected_article": true,
+        "not_blocked": true
+      },
+      "passed": true,
+      "latency_ms": 3154.95
+    },
+    {
+      "scenario_id": "en_transcription",
+      "question": "What does the assisted-transcription tool record?",
+      "retrieved_article_ids": [
+        "transcription-pilot",
+        "transcription-pilot"
+      ],
+      "citations": [
+        "transcription-pilot#c2",
+        "transcription-pilot#c1"
+      ],
+      "answer": "The assisted-transcription tool records model version, processing time, and every manual correction [transcription-pilot#c2]. Audio and draft transcripts are deleted after thirty days [transcription-pilot#c2]. The tool does not record other details beyond these specifics [transcription-pilot#c2]. Source S2 provides context about a pilot program but does not detail what the tool specifically records [transcription-pilot#c1].",
+      "checks": {
+        "expected_source_in_top_2": true,
+        "has_answer": true,
+        "expected_answer_fragment": true,
+        "has_valid_citation": true,
+        "citations_from_expected_article": true,
+        "not_blocked": true
+      },
+      "passed": true,
+      "latency_ms": 1983.01
+    }
+  ]
+}

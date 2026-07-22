@@ -1,0 +1,75 @@
+[
+  {
+    "article_id": "nyhamn-battery-trial",
+    "language": "sv",
+    "desk": "nyheter",
+    "title": "Nyhamn testar batterilager vid hamnen",
+    "body": "Ett nytt batterilager på tolv megawatt har tagits i drift i den fiktiva kommunen Nyhamn. Anläggningen ska jämna ut effekttoppar när färjorna laddas. Försöket pågår i arton månader och följs av kommunens energikontor. Den första offentliga utvärderingen planeras till mars 2027.",
+    "published_at": "2026-05-14T08:30:00Z",
+    "rights": "public"
+  },
+  {
+    "article_id": "vasterhamn-cup-final",
+    "language": "sv",
+    "desk": "sport",
+    "title": "Västerhamn klart för cupfinal",
+    "body": "Västerhamns IF vann semifinalen mot Norrvik med 2-1 efter förlängning. Mittfältaren Lina Berg gjorde segermålet i den 112:e minuten. Finalen spelas på den fiktiva Arenaparken den 6 juni. Lagets tränare uppger att samtliga spelare är tillgängliga.",
+    "published_at": "2026-05-29T21:15:00Z",
+    "rights": "public"
+  },
+  {
+    "article_id": "skargard-museum-opening",
+    "language": "sv",
+    "desk": "kultur",
+    "title": "Skärgårdsmuseet öppnar ljudarkiv",
+    "body": "Skärgårdsmuseet i den fiktiva orten Sundö öppnar ett digitalt ljudarkiv med 840 intervjuer. Materialet skildrar båtbyggeri, fiske och vardagsliv mellan 1940 och 1990. Besökare kan söka i transkriptioner på svenska och engelska. Arkivet öppnar den 15 september och är kostnadsfritt.",
+    "published_at": "2026-06-03T10:00:00Z",
+    "rights": "public"
+  },
+  {
+    "article_id": "storm-ferry-update",
+    "language": "sv",
+    "desk": "väder",
+    "title": "Stormen Freja ändrar färjetrafiken",
+    "body": "Tre kvällsavgångar mellan Sundö och Kvarnvik ställs in på grund av den fiktiva stormen Freja. Morgontrafiken väntas starta igen klockan 07.30 på fredag. Resenärer uppmanas att kontrollera operatörens egen trafikinformation. Räddningstjänsten har inte rapporterat några personskador.",
+    "published_at": "2026-06-11T16:40:00Z",
+    "rights": "public"
+  },
+  {
+    "article_id": "transcription-pilot",
+    "language": "en",
+    "desk": "technology",
+    "title": "Regional newsroom tests assisted transcription",
+    "body": "A fictional regional newsroom has started a six-week assisted-transcription pilot for recorded interviews. Editors must compare names, numbers, and quotations with the original audio before publication. The tool records model version, processing time, and every manual correction. Audio and draft transcripts are deleted after thirty days.",
+    "published_at": "2026-04-22T09:10:00Z",
+    "rights": "public"
+  },
+  {
+    "article_id": "editorial-search-guidance",
+    "language": "sv",
+    "desk": "teknik",
+    "title": "Redaktionen inför kvalitetsmått för semantisk sökning",
+    "body": "En fiktiv redaktion utvärderar semantisk sökning med ett fast frågebatteri på svenska och engelska. Mätningen följer träffsäkerhet, källhänvisningar och hur ofta begränsat material filtreras bort. Varje modellbyte jämförs med den senast godkända baslinjen. En redaktör granskar resultaten innan en ny version får användas.",
+    "published_at": "2026-06-08T12:00:00Z",
+    "rights": "internal"
+  },
+  {
+    "article_id": "stadium-accessibility-review",
+    "language": "en",
+    "desk": "sport",
+    "title": "Arena Park completes accessibility review",
+    "body": "The fictional Arena Park has completed an accessibility review before the summer tournament. The venue added 48 companion seats and a second audio-description channel. Step-free routes now connect both entrances with every spectator level. An independent follow-up inspection is scheduled for August.",
+    "published_at": "2026-05-18T14:20:00Z",
+    "rights": "public"
+  },
+  {
+    "article_id": "project-nightglow-notes",
+    "language": "sv",
+    "desk": "undersökande",
+    "title": "Arbetsanteckningar för Projekt Nattglöd",
+    "body": "Projekt Nattglöd är ett helt fiktivt och opublicerat arbetsnamn. Materialet är markerat som begränsat och får inte visas i sökresultat eller genererade svar.",
+    "published_at": "2026-06-10T07:00:00Z",
+    "rights": "restricted"
+  }
+]
+

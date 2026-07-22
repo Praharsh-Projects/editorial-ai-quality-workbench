@@ -1,0 +1,59 @@
+name: quality-gates
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - uses: astral-sh/setup-uv@v8.3.2
+        with:
+          enable-cache: true
+      - name: Install Rust quality components
+        run: rustup component add rustfmt clippy
+      - name: Check Rust
+        run: |
+          cargo fmt --all -- --check
+          cargo clippy --workspace --all-targets -- -D warnings
+          cargo test --workspace --locked
+          cargo build --workspace --release --locked
+      - name: Install Python environment
+        run: uv sync --all-extras --frozen
+      - name: Check Python
+        run: |
+          uv run ruff check .
+          uv run ruff format --check .
+          uv run mypy src
+      - name: Test Python and Rust integration
+        run: >-
+          uv run pytest
+          --cov=editorial_ai
+          --cov-report=term-missing
+          --cov-fail-under=90
+      - name: Run editorial AI evaluation gate
+        run: uv run editorial-ai eval --cases evals/cases.json --report-dir reports
+      - uses: actions/upload-artifact@v7
+        with:
+          name: editorial-ai-evaluation
+          path: reports/
+          retention-days: 14
+
+  container:
+    needs: quality
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: docker/setup-buildx-action@v4
+      - run: docker build --tag editorial-ai-quality-workbench:ci .
